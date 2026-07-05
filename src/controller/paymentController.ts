@@ -32,7 +32,7 @@ export const createOrder = async (req: AuthRequest, res: Response, next: NextFun
             receipt: `rcpt_${Date.now()}`
         })
 
-        // save pending payment to database
+        
         await Payment.create({
             studentId: req.user.id,
             courseId,
